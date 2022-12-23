@@ -21,7 +21,7 @@ CodeHiker의 브랜치 전략은 기본적으로 Git-flow를 따르며 총 4가�
 ### feature
 
 * 최소 단위의 기능을 개발하는 브랜치
-* `feat/<issue#>-<issue를 잘 나타낼 수 있는 요약>` 형식으로 작성합니다(e.g., `feat/50-apply-rest-docs`).
+* `feat/<author>-<issue#>-<issue를 잘 나타낼 수 있는 요약>` 형식으로 작성합니다(e.g., `feat/MrKeeplearning-50-apply-rest-docs`).
 * commit 기록을 정돈된 상태로 유지하기 위해 하나의 issue 단위로 squash & merge를 합니다. ([squash & merge 참고](https://sabarada.tistory.com/196))
 * 발행한 하나의 issue에 해당하는 작업을 완료했다면 pull request를 올리고 코드 리뷰를 진행한 뒤 develop 브랜치에 merge 합니다.
 
