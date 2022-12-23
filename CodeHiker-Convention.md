@@ -6,10 +6,10 @@
 
 ```shell
 # feature branch naming convention
-feature/<issue번호>-<issue요약>
+feature/<저자>-<issue번호>-<issue요약>
 
 # feature branch example
-feature/51-comment-crud
+feature/MrKeeplearning-51-comment-crud
 
 # hotfix branch naming convention
 hotfix/<version>
