@@ -1,5 +1,7 @@
 # Commit Message Convention
 
+Codehiker의 commit message convention은 [conventionalcommits.org](https://www.conventionalcommits.org/en/v1.0.0/)를 따르고 있다.
+
 # Branch Naming Convention
 
 브랜치 명명 규칙은 보조 브랜치인 feature와 hotfix에 적용합니다.
