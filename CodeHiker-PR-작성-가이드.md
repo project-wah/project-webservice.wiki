@@ -8,7 +8,7 @@
 
 ### 1.1. prefix
 
-Commit message convention에 적용하는 타입과 동일하게 사용한다.
+Commit message convention에 적용하는 타입과 동일하게 사용합니다.
 
 - **build**: 빌드 관련 파일 수정 또는 외부 종속성에 영향을 미치는 변경 사항
 - **ci**: ci 관련 파일에 대한 변경 사항
@@ -22,3 +22,17 @@ Commit message convention에 적용하는 타입과 동일하게 사용한다.
 - **refactor**: bug fix 또는 새로운 기능 추가(feat)에 해당되지 않는 코드 변경 사항
 - **style**: 코드의 본래 의도에 영향을 미치지 않는 변경 사항(공백, 세미콜론 누락 등)
 - **test**: 테스트 코드를 추가 또는 기존 테스트 코드 수정
+
+## 2. 본문
+
+`pull_request_template` 양식에 맞추어 작성합니다.
+
+```
+## 작업 내용
+
+## 스크린샷
+
+## 주의사항
+
+closes #{issue_number}
+```
