@@ -28,7 +28,7 @@ CodeHiker의 브랜치 전략은 기본적으로 Git-flow를 따르며 총 4가�
 ### hotfix
 * 배포된 소스에서 버그가 발생하면 생성되는 브랜치
 * develop 브랜치에서 찾아내지 못했던 버그가 배포 후 발생했을 때 master 브랜치에서 새롭게 hotfix 브랜치를 생성합니다.
-* hotfix 브랜치는 `hotfix/vx.x.x` 형식으로 작성합니다. 예를 들어 최초 개발 배포 버전인 `0.1.0`의 프로덕트에서 첫 번째 버그가 발견되었다면 새로운 hotfix 브랜치는 `hotfix/v0.1.1`이 됩니다.
+* hotfix 브랜치는 `hotfix/vX.X.X` 형식으로 작성합니다. 예를 들어 최초 개발 배포 버전인 `0.1.0`의 프로덕트에서 첫 번째 버그가 발견되었다면 새로운 hotfix 브랜치는 `hotfix/v0.1.1`이 됩니다.
 * 버전 정보는 [Semantic Versioning](https://semver.org/lang/ko/)을 따릅니다.
 
 ## 2. 유의사항
