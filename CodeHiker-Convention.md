@@ -41,8 +41,8 @@ feature/MrKeeplearning-51-comment-crud
 # hotfix branch naming convention
 hotfix/<version>
 
-# hotfix branch example (version 1 second hotfix)
-hotfix/v1.2
+# hotfix branch example
+hotfix/v1.1.2
 ```
 
 <br/>
